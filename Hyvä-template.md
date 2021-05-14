@@ -2,7 +2,7 @@
 
 `app/design/frontend/Your/HyvaTheme/Magento_Theme/templates/elements/kiyoh.phtml`
 
-```
+```php
 <?php
 
 declare(strict_types=1);
